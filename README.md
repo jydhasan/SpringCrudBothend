@@ -5,6 +5,20 @@ A small learning project that adds, lists, edits and deletes students.
 ```
 Browser (Vue)  ->  Spring Boot REST API  ->  PostgreSQL
 ```
+# Supabase Connection
+```
+spring.application.name=demo
+
+spring.datasource.url=jdbc:postgresql://aws-1-ap-southeast-2.pooler.supabase.com:5432/postgres?sslmode=require
+spring.datasource.username=postgres.wxvejbfaxsenufndgsqq
+spring.datasource.password=${DB_PASSWORD}
+
+spring.datasource.hikari.maximum-pool-size=5
+spring.datasource.hikari.minimum-idle=1
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+```
 
 ## Tech stack
 
